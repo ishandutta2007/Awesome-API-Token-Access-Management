@@ -148,8 +148,7 @@ A curated list of the best open-source API token & access management software, s
 
 ## SaaS / Hosted Platforms
 
-
-
-* [Databricks Personal Access Tokens & Service Principals](https://databricks.com) - Enterprise identity and API token governance inside Databricks offering scoped Personal Access Tokens (PATs), OAuth M2M service principals, and token lifetime policies.
-
-* [Okta (Workforce & Customer Identity)](https://okta.com) - Enterprise Identity and Access Management platform providing OAuth 2.0/OIDC API access management, token lifecycle policies, adaptive MFA, and SCIM provisioning.
+| Platform | Description | Pricing | Free Tier / Trial Limits | Company Size (Valuation / Revenue) |
+| :--- | :--- | :--- | :--- | :--- |
+| [Databricks Personal Access Tokens & Service Principals](https://databricks.com) | Enterprise identity and API token governance inside Databricks offering scoped Personal Access Tokens (PATs), OAuth M2M service principals, and token lifetime policies. | Starts at **$0.07 / DBU** (Model Serving) & **$0.15 / DBU** (Jobs Compute) + cloud infra | **14-day free trial** ($400 usage credits; cloud infra billed separately); **Free Edition** (forever, non-commercial, serverless only: 1 small SQL warehouse, max 5 concurrent job tasks, 1 active pipeline) | **$190B valuation** ($7B+ ARR run-rate) |
+| [Okta (Workforce & Customer Identity)](https://okta.com) | Enterprise Identity and Access Management platform providing OAuth 2.0/OIDC API access management, token lifecycle policies, adaptive MFA, and SCIM provisioning. | Starts at **$6 / user / month** (Starter Plan, billed annually; **$1,500/yr** minimum contract) | **30-day free trial** (no credit card required; standard platform capabilities, advanced enterprise add-ons restricted) | **$36B market cap** ($2.91B FY26 revenue) |
